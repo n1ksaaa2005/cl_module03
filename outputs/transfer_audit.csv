@@ -1,0 +1,7 @@
+text_id,text,normalized_text,tokens,token_count,diagnostic_flags,note,reference_pipeline
+t01,Зелёный чай,Зелёный чай,Зелёный | чай,2,NFC_CHANGED | COMBINING,Проверка NFC и сохранения буквы ё.,unicode_preprocess_ngram_v1
+t02,Цена 150 рублей,Цена 150 рублей,Цена | 150 | рублей,3,NBSP,Проверка замены неразрывного пробела.,unicode_preprocess_ngram_v1
+t03,Подробнее: https://example.org/News.,Подробнее: https://example.org/News.,Подробнее | : | https://example.org/News.,3,NONE,Проверка границы URL и конечной точки.,unicode_preprocess_ngram_v1
+t04,Семья 👨‍👩‍👧,Семья 👨‍👩‍👧,Семья | 👨 | ‍ | 👩 | ‍ | 👧,6,ZWJ,Проверка сохранения ZWJ и токенизации эмодзи.,unicode_preprocess_ngram_v1
+t05,"Español, français, русский","Español, français, русский","Espa | ol | , | fran | ais | , | русский",7,NONE,Проверка латинских букв с диакритикой.,unicode_preprocess_ngram_v1
+t06,"Научно-технический проект №5, версия 3.5","Научно-технический проект №5, версия 3.5","Научно-технический | проект | № | 5 | , | версия | 3.5",7,NONE,"Проверка дефиса, чисел и пунктуации.",unicode_preprocess_ngram_v1
