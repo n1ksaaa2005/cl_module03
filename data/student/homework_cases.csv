@@ -1,0 +1,6 @@
+case_id,case_type,text,expected_behavior,decision,note
+h01,canonical_equivalence,йогурт,После NFC ожидаю слово йогурт без потери диакритического знака.,,
+h02,invisible_character,интер​фейс,Ожидаю обнаружение ZWSP и разделение слова на два токена.,,
+h03,url_hashtag_emoji,Смотри https://example.org/API #новости 👩‍💻,"Ожидаю сохранение URL и хештега, но разделение составного эмодзи.",,
+h04,encoding_mojibake,ÑÐµÑÑ,Ожидаю обнаружение признаков mojibake без автоматического восстановления.,,
+h05,token_boundary,"онлайн-курс l'amour 3,14",Ожидаю три целостных токена.,,
