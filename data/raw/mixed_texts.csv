@@ -1,0 +1,11 @@
+text_id,source_type,source,license,text,provenance_note
+pd_ru_01,public_domain,"А. С. Пушкин, «Я вас любил: любовь еще, быть может…»",public_domain,"Я вас любил: любовь еще, быть может, в душе моей угасла не совсем.","Фрагмент естественного текста из произведения, перешедшего в общественное достояние."
+pd_ru_02,public_domain,"Л. Н. Толстой, «Анна Каренина», начало романа",public_domain,"Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему.","Фрагмент естественного текста из произведения, перешедшего в общественное достояние."
+pd_en_01,public_domain,"Lewis Carroll, Alice’s Adventures in Wonderland, Chapter I",public_domain,Alice was beginning to get very tired of sitting by her sister on the bank.,"Фрагмент естественного текста из произведения, перешедшего в общественное достояние."
+fx_nfd,synthetic_fixture,Module 03,teaching_fixture,ёлка и café,Учебный пример разложенной формы Unicode NFD и комбинирующего знака.
+fx_nbsp,synthetic_fixture,Module 03,teaching_fixture,Новый текст с неразрывным пробелом.,Учебный пример с неразрывным пробелом NBSP.
+fx_zwsp,synthetic_fixture,Module 03,teaching_fixture,токен​изация меняет границы,Учебный пример с пробелом нулевой ширины ZWSP.
+fx_emoji,synthetic_fixture,Module 03,teaching_fixture,Семья 👨‍👩‍👧‍👦 пишет #NLP2026.,Учебный пример составного эмодзи с ZWJ и хештега.
+fx_url,synthetic_fixture,Module 03,teaching_fixture,См. https://example.org/NLP?q=tokenization — это тест.,Учебный пример ссылки URL и тире.
+fx_mojibake,synthetic_fixture,Module 03,teaching_fixture,"ÐŸÑ€Ð¸Ð²ÐµÑ‚, Ð¼Ð¸Ñ€!",Учебный пример искажённого текста при чтении UTF-8 как Latin-1.
+fx_boundary,synthetic_fixture,Module 03,teaching_fixture,E-mail isn't always split одинаково; версия 2.0 уже здесь.,"Учебный пример неоднозначной токенизации дефиса, апострофа и числа."

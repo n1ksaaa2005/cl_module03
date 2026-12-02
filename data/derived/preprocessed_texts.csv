@@ -1,0 +1,11 @@
+text_id,normalized_text,conservative_tokens,aggressive_tokens
+pd_ru_01,"Я вас любил: любовь еще, быть может, в душе моей угасла не совсем.","Я | вас | любил | : | любовь | еще | , | быть | может | , | в | душе | моей | угасла | не | совсем | .",я | вас | любил | любовь | еще | быть | может | душе | моей | угасла | совсем
+pd_ru_02,"Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему.","Все | счастливые | семьи | похожи | друг | на | друга | , | каждая | несчастливая | семья | несчастлива | по-своему | .",все | счастливые | семьи | похожи | друг | друга | каждая | несчастливая | семья | несчастлива | по-своему
+pd_en_01,Alice was beginning to get very tired of sitting by her sister on the bank.,Alice | was | beginning | to | get | very | tired | of | sitting | by | her | sister | on | the | bank | .,alice | was | beginning | to | get | very | tired | of | sitting | by | her | sister | on | the | bank
+fx_nfd,ёлка и café,ёлка | и | caf,ёлка | caf
+fx_nbsp,Новый текст с неразрывным пробелом.,Новый | текст | с | неразрывным | пробелом | .,новый | текст | неразрывным | пробелом
+fx_zwsp,токен изация меняет границы,токен | изация | меняет | границы,токен | изация | меняет | границы
+fx_emoji,Семья 👨‍👩‍👧‍👦 пишет #NLP2026.,Семья | 👨 | ‍ | 👩 | ‍ | 👧 | ‍ | 👦 | пишет | #NLP2026 | .,семья | пишет | #nlp2026
+fx_url,См. https://example.org/NLP?q=tokenization — это тест.,См | . | https://example.org/NLP?q=tokenization | — | это | тест | .,см | https://example.org/nlp?q=tokenization | тест
+fx_mojibake,"ÐŸÑ€Ð¸Ð²ÐµÑ‚, Ð¼Ð¸Ñ€!","€ | ¸ | ‚ | , | ¸ | € | !",
+fx_boundary,E-mail isn't always split одинаково; версия 2.0 уже здесь.,E-mail | isn't | always | split | одинаково | ; | версия | 2.0 | уже | здесь | .,e-mail | isn't | always | split | одинаково | версия | 2.0 | уже | здесь

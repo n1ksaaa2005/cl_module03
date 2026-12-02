@@ -1,0 +1,31 @@
+text_id,pipeline,token_count,tokens,text_sha256
+pd_ru_01,conservative,17,"Я | вас | любил | : | любовь | еще | , | быть | может | , | в | душе | моей | угасла | не | совсем | .",80fdbd59eb68cbbef51e02ae2e4a2b9e7d0891b95ccaa4828a2b5971b42ff0fa
+pd_ru_01,lexical,17,"я | вас | любил | : | любовь | еще | , | быть | может | , | в | душе | моей | угасла | не | совсем | .",80fdbd59eb68cbbef51e02ae2e4a2b9e7d0891b95ccaa4828a2b5971b42ff0fa
+pd_ru_01,aggressive,11,я | вас | любил | любовь | еще | быть | может | душе | моей | угасла | совсем,80fdbd59eb68cbbef51e02ae2e4a2b9e7d0891b95ccaa4828a2b5971b42ff0fa
+pd_ru_02,conservative,14,"Все | счастливые | семьи | похожи | друг | на | друга | , | каждая | несчастливая | семья | несчастлива | по-своему | .",7033adbb392d931ef009784b86f58aef2e99c72425d685a82a09ff03e9f6fc30
+pd_ru_02,lexical,14,"все | счастливые | семьи | похожи | друг | на | друга | , | каждая | несчастливая | семья | несчастлива | по-своему | .",7033adbb392d931ef009784b86f58aef2e99c72425d685a82a09ff03e9f6fc30
+pd_ru_02,aggressive,11,все | счастливые | семьи | похожи | друг | друга | каждая | несчастливая | семья | несчастлива | по-своему,7033adbb392d931ef009784b86f58aef2e99c72425d685a82a09ff03e9f6fc30
+pd_en_01,conservative,16,Alice | was | beginning | to | get | very | tired | of | sitting | by | her | sister | on | the | bank | .,5f06b523e4836a15835e98230c62718de0a27bd4be9dc2945ea569d6e5f20768
+pd_en_01,lexical,16,alice | was | beginning | to | get | very | tired | of | sitting | by | her | sister | on | the | bank | .,5f06b523e4836a15835e98230c62718de0a27bd4be9dc2945ea569d6e5f20768
+pd_en_01,aggressive,15,alice | was | beginning | to | get | very | tired | of | sitting | by | her | sister | on | the | bank,5f06b523e4836a15835e98230c62718de0a27bd4be9dc2945ea569d6e5f20768
+fx_nfd,conservative,3,ёлка | и | caf,4cb4ecca861bd2905e31fe381bfe1f3535186a51e8550159d00f27b6cf1c3e12
+fx_nfd,lexical,3,ёлка | и | caf,4cb4ecca861bd2905e31fe381bfe1f3535186a51e8550159d00f27b6cf1c3e12
+fx_nfd,aggressive,2,ёлка | caf,4cb4ecca861bd2905e31fe381bfe1f3535186a51e8550159d00f27b6cf1c3e12
+fx_nbsp,conservative,6,Новый | текст | с | неразрывным | пробелом | .,6848ff692b0e10cf14da2ec6a08b812889858073c6fdb946bf63f649d2db36ad
+fx_nbsp,lexical,6,новый | текст | с | неразрывным | пробелом | .,6848ff692b0e10cf14da2ec6a08b812889858073c6fdb946bf63f649d2db36ad
+fx_nbsp,aggressive,4,новый | текст | неразрывным | пробелом,6848ff692b0e10cf14da2ec6a08b812889858073c6fdb946bf63f649d2db36ad
+fx_zwsp,conservative,4,токен | изация | меняет | границы,bf1a37279446137d7406e03f5069cbd13d6b38f6657942fa9291cc00f4a76d20
+fx_zwsp,lexical,4,токен | изация | меняет | границы,bf1a37279446137d7406e03f5069cbd13d6b38f6657942fa9291cc00f4a76d20
+fx_zwsp,aggressive,4,токен | изация | меняет | границы,bf1a37279446137d7406e03f5069cbd13d6b38f6657942fa9291cc00f4a76d20
+fx_emoji,conservative,11,Семья | 👨 | ‍ | 👩 | ‍ | 👧 | ‍ | 👦 | пишет | #NLP2026 | .,1fe8b6ce23bb663dc8af2a841d3bab2e97addfa6c29a8fcbd8b77d6fe281978e
+fx_emoji,lexical,11,семья | 👨 | ‍ | 👩 | ‍ | 👧 | ‍ | 👦 | пишет | #nlp2026 | .,1fe8b6ce23bb663dc8af2a841d3bab2e97addfa6c29a8fcbd8b77d6fe281978e
+fx_emoji,aggressive,3,семья | пишет | #nlp2026,1fe8b6ce23bb663dc8af2a841d3bab2e97addfa6c29a8fcbd8b77d6fe281978e
+fx_url,conservative,7,См | . | https://example.org/NLP?q=tokenization | — | это | тест | .,556a6fa2b5f512fa5999d54004fb913898f8c2a4af398ed7e7a35bf1cb2f2e2c
+fx_url,lexical,7,см | . | https://example.org/nlp?q=tokenization | — | это | тест | .,556a6fa2b5f512fa5999d54004fb913898f8c2a4af398ed7e7a35bf1cb2f2e2c
+fx_url,aggressive,3,см | https://example.org/nlp?q=tokenization | тест,556a6fa2b5f512fa5999d54004fb913898f8c2a4af398ed7e7a35bf1cb2f2e2c
+fx_mojibake,conservative,7,"€ | ¸ | ‚ | , | ¸ | € | !",a89d4469383dbe53764bf88380650b001a43f8e36120ec3faf90c54ef581a54e
+fx_mojibake,lexical,7,"€ | ¸ | ‚ | , | ¸ | € | !",a89d4469383dbe53764bf88380650b001a43f8e36120ec3faf90c54ef581a54e
+fx_mojibake,aggressive,0,,a89d4469383dbe53764bf88380650b001a43f8e36120ec3faf90c54ef581a54e
+fx_boundary,conservative,11,E-mail | isn't | always | split | одинаково | ; | версия | 2.0 | уже | здесь | .,c5c5a3babcef174d2072b16217f2c56b74c59919f7ece2482477ba452c15b44a
+fx_boundary,lexical,11,e-mail | isn't | always | split | одинаково | ; | версия | 2.0 | уже | здесь | .,c5c5a3babcef174d2072b16217f2c56b74c59919f7ece2482477ba452c15b44a
+fx_boundary,aggressive,9,e-mail | isn't | always | split | одинаково | версия | 2.0 | уже | здесь,c5c5a3babcef174d2072b16217f2c56b74c59919f7ece2482477ba452c15b44a

@@ -1,0 +1,11 @@
+text_id,source_type,codepoint_count,approx_grapheme_count,nfc_changed,contains_combining,contains_nbsp,contains_zwsp,contains_zwj,looks_mojibake,raw_sha256,nfc_text
+pd_ru_01,public_domain,66,66,False,False,False,False,False,False,80fdbd59eb68cbbef51e02ae2e4a2b9e7d0891b95ccaa4828a2b5971b42ff0fa,"Я вас любил: любовь еще, быть может, в душе моей угасла не совсем."
+pd_ru_02,public_domain,91,91,False,False,False,False,False,False,7033adbb392d931ef009784b86f58aef2e99c72425d685a82a09ff03e9f6fc30,"Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему."
+pd_en_01,public_domain,75,75,False,False,False,False,False,False,5f06b523e4836a15835e98230c62718de0a27bd4be9dc2945ea569d6e5f20768,Alice was beginning to get very tired of sitting by her sister on the bank.
+fx_nfd,synthetic_fixture,13,11,True,True,False,False,False,False,4cb4ecca861bd2905e31fe381bfe1f3535186a51e8550159d00f27b6cf1c3e12,ёлка и café
+fx_nbsp,synthetic_fixture,35,35,False,False,True,False,False,False,6848ff692b0e10cf14da2ec6a08b812889858073c6fdb946bf63f649d2db36ad,Новый текст с неразрывным пробелом.
+fx_zwsp,synthetic_fixture,27,27,False,False,False,True,False,False,bf1a37279446137d7406e03f5069cbd13d6b38f6657942fa9291cc00f4a76d20,токен​изация меняет границы
+fx_emoji,synthetic_fixture,29,23,False,False,False,False,True,False,1fe8b6ce23bb663dc8af2a841d3bab2e97addfa6c29a8fcbd8b77d6fe281978e,Семья 👨‍👩‍👧‍👦 пишет #NLP2026.
+fx_url,synthetic_fixture,54,54,False,False,False,False,False,False,556a6fa2b5f512fa5999d54004fb913898f8c2a4af398ed7e7a35bf1cb2f2e2c,См. https://example.org/NLP?q=tokenization — это тест.
+fx_mojibake,synthetic_fixture,21,21,False,False,False,False,False,True,a89d4469383dbe53764bf88380650b001a43f8e36120ec3faf90c54ef581a54e,"ÐŸÑ€Ð¸Ð²ÐµÑ‚, Ð¼Ð¸Ñ€!"
+fx_boundary,synthetic_fixture,58,58,False,False,False,False,False,False,c5c5a3babcef174d2072b16217f2c56b74c59919f7ece2482477ba452c15b44a,E-mail isn't always split одинаково; версия 2.0 уже здесь.

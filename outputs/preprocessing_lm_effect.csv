@@ -1,0 +1,3 @@
+pipeline,n,alpha,train_tokens,vocabulary_size,predicted_tokens,zero_events,cross_entropy,perplexity,perplexity_directly_comparable
+conservative,2,0.1,49,44,17,0,4.324329425673743,20.033317233453513,REFERENCE ROW
+aggressive,2,0.1,43,39,15,0,4.262411824228319,19.19171620638307,NO — token stream differs
