@@ -1,0 +1,6 @@
+case_id,case_type,text,expected_behavior,normalized_text,tokens,token_count,diagnostic_flags,decision,note
+h01,canonical_equivalence,йогурт,После NFC ожидаю слово йогурт без потери диакритического знака.,йогурт,йогурт,1,NFC_CHANGED | COMBINING,NORMALIZE,NFC объединяет U+0438 и U+0306. Слово йогурт сохранено целиком.
+h02,invisible_character,интер​фейс,Ожидаю обнаружение ZWSP и разделение слова на два токена.,интер фейс,интер | фейс,2,ZWSP,NEEDS HUMAN RULE,U+200B заменён пробелом. Нарушена целостность слова интерфейс.
+h03,url_hashtag_emoji,Смотри https://example.org/API #новости 👩‍💻,"Ожидаю сохранение URL и хештега, но разделение составного эмодзи.",Смотри https://example.org/API #новости 👩‍💻,Смотри | https://example.org/API | #новости | 👩 | ‍ | 💻,6,ZWJ,KEEP,"URL и хештег сохранены. ZWJ сохранён при нормализации, но эмодзи разделён токенизатором."
+h04,encoding_mojibake,ÑÐµÑÑ,Ожидаю обнаружение признаков mojibake без автоматического восстановления.,ÑÐµÑÑ, |  | ,3,MOJIBAKE_FLAG,FLAG,Обнаружены признаки mojibake. Автоматическое исправление не выполняется.
+h05,token_boundary,"онлайн-курс l'amour 3,14",Ожидаю три целостных токена.,"онлайн-курс l'amour 3,14","онлайн-курс | l'amour | 3,14",3,NONE,KEEP,"Дефисное слово, апостроф и десятичное число сохранены как три целостных токена."
